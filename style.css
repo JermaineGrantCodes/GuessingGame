@@ -1,0 +1,176 @@
+/* =================================
+   TASTE THE WORLD - MAIN DESIGN
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8f5ed;
+    color: #243b32;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* Main heading */
+
+#main-h {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #245744;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    color: #718078;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Main quiz card */
+
+.quiz-container {
+    background-color: #ffffff;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 24px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Score and progress */
+
+.quiz-info {
+    background-color: #edf5ef;
+    padding: 15px 20px;
+    border-radius: 12px;
+    color: #245744;
+    font-weight: 700;
+}
+
+/* Food image */
+
+.image-container {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.dish-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.dish-image[hidden] {
+    display: none;
+}
+
+/* Question */
+
+#question-text {
+    color: #245744;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#dish-name {
+    color: #e68a35;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Answer buttons */
+
+.answer-btn {
+    background-color: #ffffff;
+    border: 2px solid #dce6df;
+    border-radius: 12px;
+    color: #245744;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 16px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.answer-btn:hover:not(:disabled) {
+    background-color: #245744;
+    color: #ffffff;
+    border-color: #245744;
+    transform: translateY(-3px);
+}
+
+/* Correct and incorrect answers */
+
+.correct-ans {
+    background-color: #d7f5df !important;
+    border-color: #35a853 !important;
+    color: #176b31 !important;
+}
+
+.wrong-ans {
+    background-color: #ffe0e0 !important;
+    border-color: #dc3545 !important;
+    color: #a51f2b !important;
+}
+
+/* Feedback */
+
+.feedback {
+    font-size: 1.1rem;
+    font-weight: 700;
+    min-height: 30px;
+}
+
+/* Next button */
+
+.next-btn {
+    background-color: #e68a35;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 35px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.next-btn:hover:not(:disabled) {
+    background-color: #c96c1c;
+    transform: translateY(-2px);
+}
+
+.next-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 576px) {
+
+    #main-h {
+        font-size: 2rem;
+    }
+
+    .quiz-container {
+        padding: 20px;
+    }
+
+    #question-text {
+        font-size: 1.2rem;
+    }
+
+    .dish-image {
+        max-height: 230px;
+    }
+
+    .answer-btn {
+        padding: 13px;
+    }
+}
