@@ -38,6 +38,6 @@ Document the comments used during the project and explain what each command does
 - Docker image creation.
 - Container registry.
 - Successful cloud deployment.
-- Running application.
+- Running [application](https://github.com/JermaineGrantCodes/GuessingGame/blob/main/screenshots/Screenshot%202026-12-11%20at%2017.47.40.png)
 
 **7. Challenges and Lessons Learned**
