@@ -1,0 +1,77 @@
+[
+  {
+    "dish": "Jerk Chicken",
+    "country": "Jamaica",
+    "image": "images/jerk-chicken.jpg"
+  },
+  {
+    "dish": "Pizza",
+    "country": "Italy",
+    "image": "images/pizza.jpg"
+  },
+  {
+    "dish": "Sushi",
+    "country": "Japan",
+    "image": "images/sushi.jpg"
+  },
+  {
+    "dish": "Tacos",
+    "country": "Mexico",
+    "image": "images/tacos.jpg"
+  },
+  {
+    "dish": "Pad Thai",
+    "country": "Thailand",
+    "image": "images/pad-thai.jpg"
+  },
+  {
+    "dish": "Poutine",
+    "country": "Canada",
+    "image": "images/poutine.jpg"
+  },
+  {
+    "dish": "Paella",
+    "country": "Spain",
+    "image": "images/paella.jpg"
+  },
+  {
+    "dish": "Croissant",
+    "country": "France",
+    "image": "images/croissant.jpg"
+  },
+  {
+    "dish": "Biryani",
+    "country": "India",
+    "image": "images/biryani.jpg"
+  },
+  {
+    "dish": "Feijoada",
+    "country": "Brazil",
+    "image": "images/feijoada.jpg"
+  },
+  {
+    "dish": "Kimchi",
+    "country": "South Korea",
+    "image": "images/kimchi.jpg"
+  },
+  {
+    "dish": "Moussaka",
+    "country": "Greece",
+    "image": "images/moussaka.jpg"
+  },
+  {
+    "dish": "Injera",
+    "country": "Ethiopia",
+    "image": "images/injera.jpg"
+  },
+  {
+    "dish": "Nasi Goreng",
+    "country": "Indonesia",
+    "image": "images/nasi-goreng.jpg"
+  },
+  {
+    "dish": "Fish and Chips",
+    "country": "United Kingdom",
+    "image": "images/fish-and-chips.jpg"
+  }
+]
