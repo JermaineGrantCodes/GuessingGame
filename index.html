@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taste the World | Food Geography Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- jQuery: load only once -->
+    <script src="https://code.jquery.com/jquery-3.7.0.slim.min.js"></script>
+</head>
+
+<body>
+
+    <main class="container py-5">
+
+        <!-- Game heading -->
+        <header class="text-center mb-5">
+            <h1 id="main-h">🌍 Taste the World</h1>
+            <p class="subtitle">
+                Explore the world, one delicious dish at a time!
+            </p>
+        </header>
+
+        <!-- Quiz information -->
+        <section class="quiz-container">
+
+            <div class="quiz-info d-flex justify-content-between mb-4">
+                <span id="progress">Question 1 of 15</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <!-- Food image and question -->
+            <div class="food-section text-center">
+
+                <div class="image-container">
+                    <img
+                        id="dish-image"
+                        class="dish-image"
+                        alt="Photograph of the dish"
+                        hidden
+                    >
+                </div>
+
+                <h2 id="question-text">
+                    Which country is this dish associated with?
+                </h2>
+
+                <h3 id="dish-name">Loading delicious dishes...</h3>
+
+            </div>
+
+            <!-- Answer choices -->
+            <div class="answer-section">
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <button type="button" id="opt1"
+                            class="opt ans-btn answer-btn w-100">
+                        </button>
+                    </div>
+
+                    <div class="col-md-6">
+                        <button type="button" id="opt2"
+                            class="opt ans-btn answer-btn w-100">
+                        </button>
+                    </div>
+
+                    <div class="col-md-6">
+                        <button type="button" id="opt3"
+                            class="opt ans-btn answer-btn w-100">
+                        </button>
+                    </div>
+
+                    <div class="col-md-6">
+                        <button type="button" id="opt4"
+                            class="opt ans-btn answer-btn w-100">
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Answer feedback -->
+            <div id="feedback" class="feedback text-center mt-4"
+                aria-live="polite">
+            </div>
+
+            <!-- Next question -->
+            <div class="text-center mt-4">
+                <button
+                    type="button"
+                    id="nxt-btn"
+                    class="next-btn"
+                    disabled
+                >
+                    Next Question
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
